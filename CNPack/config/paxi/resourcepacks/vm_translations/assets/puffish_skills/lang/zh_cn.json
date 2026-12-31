@@ -1,0 +1,12 @@
+{
+  "command.puffish_skills.category.open.success.single": "已打开类别 %s 界面（%s）",
+  "command.puffish_skills.skills.lock.success.multiple": "已锁定 %s 个技能，类别 %s（%s 位玩家）",
+  "command.puffish_skills.category.open.success.multiple": "已打开类别 %s 界面（%s 位玩家）",
+  "command.puffish_skills.experience.get.success": "%3$s 拥有 %1$s 点经验（类别：%2$s）",
+  "command.puffish_skills.points.get.success": "%3$s 拥有 %1$s 点技能点（类别：%2$s）",
+  "command.puffish_skills.open.success.multiple": "已为 %s 位玩家打开技能界面",
+  "command.puffish_skills.open.success.single": "已为 %s 打开技能界面",
+  "toast.puffish_skills.missing_config.description": "未提供技能树，请确保添加一个。",
+  "command.puffish_skills.skills.lock.success.single": "已锁定 %s 个技能，类别 %s（%s）",
+  "command.puffish_skills.no_experience": "此类别未启用经验"
+}

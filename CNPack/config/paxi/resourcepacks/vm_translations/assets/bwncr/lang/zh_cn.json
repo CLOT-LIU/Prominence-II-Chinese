@@ -1,0 +1,13 @@
+{
+  "badwithernocookiereloaded.general.tooltip": "可取消的全局基础音效与事件",
+  "text.autoconfig.bwncr.option.general.silenceWither": "静音凋灵",
+  "text.autoconfig.bwncr.title": "Bad Wither No Cookie - Reloaded",
+  "text.autoconfig.bwncr.option.general.silenceDragon": "静音末影龙",
+  "text.autoconfig.bwncr.option.general.silenceLightning": "静音闪电",
+  "badwithernocookiereloaded.xtra.tooltip": "可取消的额外本地化音效",
+  "badwithernocookiereloaded.localized settings.silenceus": "示例：entity.sheep.step - 使用 /listen 查看其他音效",
+  "text.autoconfig.bwncr.option.general.silenceTrader": "静音流浪商人",
+  "text.autoconfig.bwncr.option.general.silenceUs": "静音自身音效",
+  "text.autoconfig.bwncr.option.general": "常规",
+  "text.autoconfig.bwncr.option.general.debugMode": "调试模式"
+}

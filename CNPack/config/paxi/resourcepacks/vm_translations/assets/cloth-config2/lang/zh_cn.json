@@ -1,0 +1,8 @@
+{
+  "text.cloth-config.search": "搜索...",
+  "modifier.cloth-config.alt": "Alt + %s",
+  "text.cloth-config.testing.2": "Cloth Config Wiki",
+  "modifier.cloth-config.shift": "Shift + %s",
+  "modifier.cloth-config.ctrl": "Ctrl + %s",
+  "text.cloth-config.value": "值：%s"
+}

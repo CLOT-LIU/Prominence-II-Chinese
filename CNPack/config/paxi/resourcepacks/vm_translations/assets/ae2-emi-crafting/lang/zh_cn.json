@@ -1,0 +1,16 @@
+{
+  "ae2-emi-crafting.error.crafting.storage_terminal": "无法使用 ME 存储终端进行合成",
+  "text.autoconfig.ae2-emi-crafting.title": "AE2 EMI 合成集成",
+  "text.autoconfig.ae2-emi-crafting.option.bomsync.@Tooltip": "允许 EMI 读取 ME 系统的内容",
+  "text.autoconfig.ae2-emi-crafting.option.exmi.@Tooltip": "阻止注册 ExMI 的 AE2 配方",
+  "ae2-emi-crafting.category_inscriber": "压印器",
+  "ae2-emi-crafting.category_entropy_manipulator": "熵操纵器",
+  "text.autoconfig.ae2-emi-crafting.option.exmi": "额外模组集成",
+  "text.autoconfig.ae2-emi-crafting.category.emi": "EMI",
+  "text.autoconfig.ae2-emi-crafting.category.integration": "模组集成",
+  "ae2-emi-crafting.category_transform": "世界内转化",
+  "ae2-emi-crafting.category_condenser": "物质冷凝器",
+  "text.autoconfig.ae2-emi-crafting.option.bomsync": "材料清单同步",
+  "ae2-emi-crafting.category_attunement": "P2P 隧道调谐",
+  "ae2-emi-crafting.category_charger": "充能器"
+}

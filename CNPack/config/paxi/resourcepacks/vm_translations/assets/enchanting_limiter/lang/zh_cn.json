@@ -1,0 +1,17 @@
+{
+  "enchanting_limiter.option.override_mode.desc": "绝对：覆盖值替换默认限制，负的覆盖值则取消限制。相对：覆盖值加到默认限制上。",
+  "enchanting_limiter.option.override_mode": "覆盖模式",
+  "enchanting_limiter.option.overrides.desc": "按物品（modid:item）或物品标签（#modid:tag）设置的限制。物品 ID 优先于标签。多个标签之间，以列表中排在最前者的为准。",
+  "enchanting_limiter.option.override_mode.value.absolute": "绝对",
+  "enchanting_limiter.option.default_limit.desc": "一件物品可容纳的附魔数量。-1 表示关闭限制器，0 表示关闭附魔。书和附魔书没有限制，除非覆盖项中指定了它们。",
+  "enchanting_limiter.option.curses_add_slots": "诅咒增加槽位",
+  "enchanting_limiter.option.level_cap.desc": "玩家可达到的最高经验等级。-1 表示关闭上限，0 表示关闭经验等级。",
+  "enchanting_limiter.option.default_limit": "默认附魔上限",
+  "enchanting_limiter.option.override_mode.value.relative": "相对",
+  "enchanting_limiter.option.overrides": "限制覆盖",
+  "enchanting_limiter.option.level_cap": "等级上限",
+  "enchanting_limiter.option.curses_add_slots.desc": "关：诅咒与其他附魔一样占用槽位。开：诅咒不占用槽位，且物品上的每个诅咒会额外增加一个槽位。",
+  "enchanting_limiter.category.general": "常规",
+  "tooltip.enchanting_limiter.slots": "%s/%s 个附魔",
+  "enchanting_limiter.config.title": "Enchanting Limiter"
+}

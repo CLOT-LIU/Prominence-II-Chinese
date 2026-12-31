@@ -1,0 +1,6 @@
+{
+  "lootr.commands.usage": "/lootr barrel | barrel <战利品表> | chest | chest <战利品表> | cart | cart <战利品表> | shulker | shulker <战利品表> | convert | custom <id> | refresh | decay",
+  "itemGroup.lootr.lootr": "Lootr",
+  "text.autoconfig.lootr.title": "Lootr",
+  "lootr.commands.summon": "已在 %1$s 处使用战利品表 %2$s 召唤了一辆 Lootr 矿车。"
+}

@@ -1,0 +1,7 @@
+{
+  "reactive_music.config.option.debug_mode_enabled": "启用调试模式",
+  "reactive_music.title": "Reactive Music",
+  "reactive_music.config.option.music_delay": "音乐延迟",
+  "reactive_music.config.category.general": "通用",
+  "reactive_music.config.category.debug": "调试"
+}

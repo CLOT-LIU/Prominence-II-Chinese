@@ -1,0 +1,16 @@
+{
+  "vanilla_enchants_expanded.option.scavenger_excluded": "排除清道夫",
+  "vanilla_enchants_expanded.option.smite_excluded": "排除亡灵杀手",
+  "vanilla_enchants_expanded.category.general": "排除的武器",
+  "vanilla_enchants_expanded.option.knowledge_excluded": "排除岁月知识",
+  "vanilla_enchants_expanded.option.smite_excluded.desc": "永远无法获得亡灵杀手、且其亡灵杀手无效的物品。填写物品 ID、#标签或 namespace:*。",
+  "enchantment.vanilla_enchants_expanded.ender_trick.desc": "箭矢和弩箭会击中末影人，而不是让它传送逃走。",
+  "vanilla_enchants_expanded.option.looting_excluded.desc": "永远无法获得抢夺、且其抢夺无效的物品。填写物品 ID、#标签或 namespace:*。",
+  "vanilla_enchants_expanded.option.knowledge_excluded.desc": "永远无法获得 Zenith 的岁月知识、且其岁月知识无效的物品。填写物品 ID、#标签或 namespace:*。",
+  "enchantment.vanilla_enchants_expanded.ender_trick": "末影戏法",
+  "vanilla_enchants_expanded.option.looting_excluded": "排除抢夺",
+  "enchantment.vanilla_enchants_expanded.enchanted_tip": "附魔箭尖",
+  "vanilla_enchants_expanded.option.scavenger_excluded.desc": "永远无法获得 Zenith 的清道夫、且其清道夫无效的物品。填写物品 ID、#标签或 namespace:*。",
+  "enchantment.vanilla_enchants_expanded.enchanted_tip.desc": "对于无视箭矢的 Boss，箭矢和弩箭仍能造成部分伤害：最高三分之二，药箭则为一半。",
+  "vanilla_enchants_expanded.config.title": "原版附魔扩展"
+}

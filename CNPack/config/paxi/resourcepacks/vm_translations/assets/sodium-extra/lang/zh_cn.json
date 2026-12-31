@@ -1,0 +1,13 @@
+{
+  "options.particles.minecraft.item_cobweb": "物品蜘蛛网",
+  "sodium-extra.overlay.fps": "%s FPS",
+  "options.particles.minecraft.ominous_spawning": "不祥生成",
+  "options.particles.minecraft.gust_emitter_large": "大型阵风发射器",
+  "options.particles.minecraft.infested": "盘丝",
+  "options.particles.minecraft.dust_pillar.tooltip": "由重锤砸击攻击产生。",
+  "options.particles.minecraft.gust_emitter_small": "小型阵风发射器",
+  "options.particles.minecraft.gust_emitter_small.tooltip": "风弹击中方块时产生。会生成若干阵风粒子。",
+  "options.particles.minecraft.dust_pillar": "尘土柱",
+  "options.particles.minecraft.gust_emitter_large.tooltip": "风弹击中方块时产生。会生成若干阵风粒子。",
+  "options.particles.minecraft.infested.tooltip": "由带有盘丝效果的实体产生。"
+}

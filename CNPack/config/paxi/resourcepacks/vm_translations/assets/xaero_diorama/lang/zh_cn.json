@@ -1,0 +1,10 @@
+{
+  "xaero_diorama.configuration.showButton": "显示 3D 按钮",
+  "xaero_diorama.configuration.sync": "路径点同步",
+  "xaero_diorama.configuration.ui.showButton": "显示 3D 按钮",
+  "xaero_diorama.configuration.sync_enabled": "同步路径点",
+  "xaero_diorama.configuration.ui": "界面",
+  "xaero_diorama.configuration.syncEnabled": "同步路径点",
+  "xaero_diorama.configuration.sync.syncEnabled": "同步路径点",
+  "xaero_diorama.configuration.show_button": "显示 3D 按钮"
+}

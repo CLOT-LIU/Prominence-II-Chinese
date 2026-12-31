@@ -1,0 +1,4 @@
+{
+  "gamerule.doConcreteSetup.description": "设为 false 将禁用生物生成、将时间锁定在正午并清除天气。",
+  "gamerule.doConcreteSetup": "Concrete 初始化"
+}

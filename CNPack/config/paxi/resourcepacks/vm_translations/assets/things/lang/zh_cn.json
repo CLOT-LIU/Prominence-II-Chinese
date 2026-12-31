@@ -1,0 +1,168 @@
+{
+  "text.config.things.option.renderTrinkets": "渲染饰品",
+  "text.config.things.option.sockPerLevelSpeedAmplifier": "袜子速度倍率",
+  "block.things.deepslate_gleaming_ore": "深板岩璀璨矿",
+  "item.things.socks.jumpy": "弹跳",
+  "gui.things.displacement_tome.delete": "删除",
+  "item.things.empty_agglomeration.tooltip": "与两件至少共用一个饰品栏位的饰品结合，将它们聚合",
+  "item.things.hades_crystal.tooltip": "提供永久抗火效果。与§f蜡腺§7一同佩戴会更加炫酷",
+  "item.things.consolation_cake.hint": "你可以用它兑换一个安慰蛋糕",
+  "item.things.shock_absorber.tooltip": "将摔落伤害降低 20%%（最多 8 颗心），并降低 75%% 的动能伤害",
+  "advancement.things.riot_gauntlet.description": "missingno",
+  "advancement.things.agglomerate_apple.description": "一个奇怪却又颇具创新的想法",
+  "text.config.things.option.renderAppleTrinket": "渲染苹果饰品",
+  "item.things.placebo.tooltip": "装备时，有 25%% 的几率不消耗药水",
+  "advancement.things.agglomerate.title": "双倍饰品，双倍乐趣",
+  "text.config.things.option.enableAgglomerationInvScrollSelection": "聚合时允许在背包内滚动选择",
+  "advancement.things.agglomerate.description": "将两件饰品聚合，既有趣又有收益",
+  "gui.things.displacement_tome.no_pages": [
+    "",
+    {
+      "color": "yellow",
+      "bold": true,
+      "text": "! "
+    },
+    {
+      "color": "gray",
+      "text": "没有位移页"
+    }
+  ],
+  "item.things.socks.speed_2": "博尔特",
+  "item.things.socks": "袜子",
+  "advancement.things.arm_extender.title": "再也不怕够不着",
+  "item.things.agglomeration": "聚合",
+  "text.config.things.option.waxGlandMultiplier": "蜡腺速度倍率",
+  "advancement.things.mining_gloves.title": "又回到了矿洞里♪",
+  "item.things.displacement_tome.tooltip": "用于传送的精巧工具。右键点击末影珍珠进行充能",
+  "text.config.things.option.displacementTomeFuelConsumption": "位移魔典燃料消耗",
+  "text.things.crafting_component": "合成材料",
+  "text.config.things.option.effectLevels.riotGauntletStrength": "狂暴臂铠力量等级",
+  "item.things.socks.tooltip": [
+    "提升行走速度，并可选提供跳跃提升（含自动上台阶）。按 ",
+    {
+      "index": 0,
+      "color": "white"
+    },
+    " 切换跳跃提升"
+  ],
+  "text.config.things.option.appleTrinket": "启用苹果饰品",
+  "gui.things.displacement_tome.rename": "重命名",
+  "text.config.things.option.nerfBeaconsWithMomentum": "削弱带动能效果的信标",
+  "item.things.container_key.tooltip": "用于锁定容器，潜行点击可锁定/解锁。打开已锁定的容器需要它",
+  "item.things.broken_watch": "破损的手表",
+  "item.things.broken_watch.tooltip": "将状态效果持续时间延长 50%%",
+  "advancement.things.empty_agglomeration.description": "合成一个空聚合",
+  "item.things.hardening_catalyst.tooltip": "在铁砧中使用，可让任意物品无法破坏",
+  "item.things.mining_gloves.tooltip": "提供永久急迫 II",
+  "advancement.things.empty_agglomeration.title": "平衡？谁在乎平衡？",
+  "block.things.deepslate_glowstone_fixture": "深板岩制萤石灯具",
+  "advancement.things.eat_agglomerated_apple.title": "仅此一次",
+  "gui.things.displacement_tome.create": "创建",
+  "item.things.riot_gauntlet.tooltip": "提供永久力量",
+  "advancement.things.shock_absorber.description": "合成一个减震器",
+  "advancement.things.agglomerate_apple.title": "滋养",
+  "text.config.things.option.infernalScepterDurability": "烈焰魔杖最大耐久",
+  "item.things.empty_agglomeration": "空聚合",
+  "advancement.things.broken_watch.title": "一天也能对两次",
+  "text.config.things.option.effectLevels.mossNecklaceRegen": "苔藓项链生命恢复等级",
+  "item.things.socks.speed_illegal": "调皮",
+  "text.config.things.option.generateGleamingOre": "璀璨矿生成",
+  "item.things.rabbit_foot_charm.tooltip": "提供永久跳跃提升 II",
+  "advancement.things.shock_absorber.title": "廉价版猫咪反射",
+  "item.things.infernal_scepter.tooltip": "发射火球，以火焰弹作为弹药",
+  "item.things.socks.speed_1": "飞速",
+  "item.things.arm_extender.tooltip": "将你的触及距离延长 2 格",
+  "text.config.things.option.enableAgglomeration": "启用聚合",
+  "text.config.things.category.effectLevels": "饰品状态效果",
+  "item.things.luck_of_the_irish.tooltip": "有点像把毒马铃薯变成金苹果",
+  "key.things.toggle_socks_jump_boost": "切换袜子跳跃提升",
+  "item.things.monocle.tooltip": "提供永久夜视",
+  "item.things.arm_extender": "手臂延长器",
+  "item.things.moss_necklace.tooltip": "处于光照中时提供生命恢复 II",
+  "advancement.things.broken_watch.description": "合成一块破损的手表",
+  "item.things.socks.speed_0": "普通",
+  "text.config.things.option.makeLockedContainersUnbreakable": "锁定的容器不可破坏",
+  "item.things.shock_absorber": "减震器",
+  "text.config.things.option.effectLevels.miningGloveMomentum": "挖矿手套动量等级",
+  "advancement.things.arm_extender.description": "合成一个手臂延长器",
+  "item.things.enchanted_wax_gland.tooltip": "让你能在水面漂浮。而且似乎还能跑得飞快",
+  "text.config.things.title": "『杂七杂八的东西』配置",
+  "advancement.things.riot_gauntlet.title": "missingno",
+  "category.things.broken_watch": "破损的手表",
+  "advancement.things.eat_agglomerated_apple.description": "它只能滋养你一次。而且现在它已经坏了",
+  "text.config.things.option.renderAgglomerationTrinket": "渲染聚合饰品",
+  "gui.things.displacement_tome.charges": [
+    {
+      "text": "充能： ",
+      "color": "gray"
+    },
+    {
+      "index": 0,
+      "color": "white"
+    }
+  ],
+  "item.things.consolation_cake": [
+    {
+      "italic": false,
+      "text": ""
+    },
+    {
+      "text": "❤",
+      "color": "#EB1D36"
+    },
+    {
+      "text": " 慰藉蛋糕 "
+    },
+    {
+      "text": "❤",
+      "color": "#EB1D36"
+    }
+  ],
+  "item.things.displacement_tome.tooltip.charges": [
+    {
+      "text": "充能： ",
+      "color": "gray"
+    },
+    {
+      "index": 0,
+      "color": "#5800FF"
+    }
+  ],
+  "text.things.tooltip_hint": [
+    {
+      "text": "按住 ",
+      "color": "gray"
+    },
+    {
+      "text": "Shift",
+      "color": "gold"
+    },
+    " 以查看更多信息"
+  ],
+  "item.things.item_magnet.tooltip": [
+    {
+      "text": "⚡ ",
+      "color": "#8000ff"
+    },
+    {
+      "text": "充能： ",
+      "color": "gray"
+    },
+    {
+      "index": 0,
+      "color": "dark_gray"
+    }
+  ],
+  "item.things.ender_pouch.tooltip": [
+    {
+      "text": "按下 ",
+      "color": "gray"
+    },
+    {
+      "index": 0,
+      "color": "white"
+    },
+    " 以打开末影箱物品栏"
+  ],
+  "advancement.things.mining_gloves.description": "我们的镐左右挥舞♪（合成一副挖矿手套）"
+}

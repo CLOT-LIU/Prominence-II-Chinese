@@ -1,0 +1,17 @@
+{
+  "item.createaddition.spool.tooltip.behaviour1": "会移除线缆连接，并返还一个已缠好线的_线轴_。",
+  "attack.death.createaddition.tesla_coil.player": "%1$s 在与 %2$s 的战斗中受到了致命电击",
+  "item.createaddition.diamond_grit_sandpaper.tooltip.summary": "可用于_精炼材料_。该过程可以使用_机械手_实现自动化。",
+  "item.createaddition.diamond_grit_sandpaper.tooltip.condition1": "使用时",
+  "attack.death.createaddition.barbed_wire": "%1$s 尝试越过铁丝网",
+  "item.createaddition.diamond_grit_sandpaper.tooltip.behaviour1": "对_副手_持有或掉落在_地面_上的物品进行抛光，需_看向它们_",
+  "attack.death.createaddition.tesla_coil": "%1$s 受到了致命电击",
+  "block.createaddition.electrum_block": "琥珀金块",
+  "createaddition.subtitle.loud_zap": "特斯拉线圈：电击",
+  "createaddition.subtitle.little_zap": "特斯拉线圈：火花",
+  "itemGroup.createaddition.main": "Create Crafts & Additions",
+  "item.createaddition.electrum_spool.tooltip.summary": "用于存储线缆。",
+  "item.createaddition.spool.tooltip.condition1": "右击两个已连接的连接器",
+  "attack.death.createaddition.barbed_wire.player": "%1$s 在与 %2$s 的战斗中尝试越过铁丝网",
+  "item.createaddition.festive_spool.tooltip.summary": "用于存储线缆。"
+}

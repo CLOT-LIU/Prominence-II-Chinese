@@ -1,0 +1,11 @@
+{
+  "lootr_additions.option.dimensions.seconds": "刷新计时（秒）",
+  "lootr_additions.option.dimensions": "维度",
+  "lootr_additions.option.dimensions.seconds.desc": "容器刷新所需的秒数。请自行输入数字。36000 即 10 小时。",
+  "lootr_additions.message.refresh_ready": "关闭此箱子以生成新的战利品",
+  "lootr_additions.category.general": "通用",
+  "lootr_additions.option.dimensions.refresh.desc": "开启后，此维度中的每个 Lootr 容器都会为玩家刷新。",
+  "lootr_additions.option.dimensions.refresh": "刷新 Lootr 容器",
+  "lootr_additions.config.title": "Lootr Additions",
+  "lootr_additions.option.dimensions.desc": "每个维度一项。世界启动时，新维度会以刷新关闭、10 小时的默认值加入。"
+}

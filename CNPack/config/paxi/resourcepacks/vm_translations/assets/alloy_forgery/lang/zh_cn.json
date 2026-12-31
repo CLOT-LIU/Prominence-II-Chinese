@@ -1,0 +1,15 @@
+{
+  "itemGroup.alloy_forgery.alloy_forgery.button.github": "GitHub",
+  "itemGroup.alloy_forgery.alloy_forgery.button.curseforge": "CurseForge",
+  "tag.item.c.raw_iron_blocks": "粗铁矿石块",
+  "container.alloy_forgery.rei.button": "切换等级覆盖",
+  "itemGroup.alloy_forgery.alloy_forgery.button.modrinth": "Modrinth",
+  "emi.category.alloy_forgery.alloy_forge": "合金冶炼",
+  "tag.item.c.raw_copper_blocks": "粗铜矿石块",
+  "tag.item.c.gold_ores": "金矿石",
+  "tag.item.c.copper_ores": "铜矿石",
+  "tag.item.c.raw_gold_blocks": "粗金矿石块",
+  "itemGroup.alloy_forgery.alloy_forgery.button.discord": "Discord",
+  "tooltip.alloy_forgery.invalid_tier": "此配方需要 %d 级的冶炼控制器",
+  "tag.item.c.iron_ores": "铁矿石"
+}

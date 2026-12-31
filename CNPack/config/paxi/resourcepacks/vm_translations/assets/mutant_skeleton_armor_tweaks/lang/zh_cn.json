@@ -1,0 +1,22 @@
+{
+  "msat.group.armor_effects": "护甲效果",
+  "msat.category.general": "通用配置",
+  "msat.option.enable_boots_effect": "启用靴子效果",
+  "msat.option.enable_chestplate_draw_speed": "启用胸甲拉弓速度",
+  "msat.option.enable_leggings_effect": "启用护腿效果",
+  "msat.tooltip.jump_boost": " II (∞)",
+  "msat.group.armor_effects.desc": "配置变异骷髅套装提供的护甲效果。",
+  "msat.option.enable_chestplate_draw_speed.desc": "穿戴 §6变异骷髅胸甲§r 时加快拉弓速度。",
+  "msat.option.enable_skull_multishot": "启用头骨多重射击",
+  "msat.tooltip.chestplate_crossbow.enabled": "§a- 弩箭兼容",
+  "msat.option.enable_leggings_effect.desc": "穿戴 §6变异骷髅护腿§r 时赋予迅捷 II。",
+  "msat.option.enable_chestplate_crossbow_tweak.desc": "穿戴时，使弩能够兼容 §6变异骷髅胸甲§r 更快的拉弓速度 §c（若已启用）§r。",
+  "msat.tooltip.speed": " II (∞)",
+  "msat.config_screen.title": "变异骷髅护甲调整",
+  "msat.option.enable_chestplate_crossbow_tweak": "启用胸甲弩箭兼容",
+  "msat.tooltip.skull_multishot": "为弓启用多重射击",
+  "msat.tooltip.chestplate_draw_speed.enabled": "§a- 更快的拉弓速度",
+  "msat.tooltip.chestplate_crossbow.disabled": "§7- 弩箭兼容",
+  "msat.option.enable_skull_multishot.desc": "穿戴 §6变异骷髅头骨§r 时启用多重射击能力。\n\n§7此能力可为弓启用多重射击，射出的箭矢散布范围比弩的多重射击附魔更小。§r",
+  "msat.option.enable_boots_effect.desc": "穿戴 §6变异骷髅靴子§r 时赋予跳跃提升 II。"
+}

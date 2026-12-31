@@ -1,0 +1,12 @@
+{
+  "config.buildguide.asyncEnabledComment": "启用异步（多线程）形状生成。",
+  "config.buildguide.persistenceEnabled": "形状持久化",
+  "config.buildguide.shapeListRandomColorsDefaultEnabled": "形状列表随机颜色",
+  "shape.buildguide.polygonalpyramid": "多边形金字塔",
+  "config.buildguide.shapeListRandomColorsDefaultEnabledComment": "默认情况下，为新添加到形状列表的形状启用随机颜色。",
+  "screen.buildguide.cubesize": "立方体尺寸",
+  "config.buildguide.asyncEnabled": "异步形状生成",
+  "shape.buildguide.helix": "螺旋",
+  "property.buildguide.degrees": "角度",
+  "config.buildguide.persistenceEnabledComment": "允许将形状保存到文件，以便重启客户端后恢复。"
+}

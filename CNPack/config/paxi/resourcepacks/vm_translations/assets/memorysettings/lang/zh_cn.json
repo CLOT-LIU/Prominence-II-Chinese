@@ -1,0 +1,10 @@
+{
+  "warning.overrecommended": "分配的内存（%s MB）超过了你系统的建议值，建议值为：%s MB。\n",
+  "warning.toolow": "分配的内存（%s MB）低于此整合包的建议值，最低为：%s MB。你系统的建议值为：%s MB。\n",
+  "button.stopremind": "不再显示",
+  "button.howto": "打开指南",
+  "warning.toomuch": "分配的内存（%s MB）超过此整合包的建议值，最大为：%s MB。你系统的建议值为：%s MB。\n",
+  "warning.32bit": "你在 64 位系统上使用了 32 位 Java，请安装 64 位 Java。",
+  "warning.recommendedbelowmin": " 你系统的建议值 %s 低于此整合包要求的最低 %s MB。你可能会遇到频繁卡顿等问题。\n",
+  "warning.underrecommended": "分配的内存（%s MB）低于你系统的建议值，建议值为：%s MB。\n"
+}

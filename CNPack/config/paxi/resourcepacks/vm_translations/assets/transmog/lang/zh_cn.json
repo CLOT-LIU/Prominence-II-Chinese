@@ -1,0 +1,12 @@
+{
+  "transmog.config.disable_during_pvp_duration.label": "%d 秒",
+  "transmog.config.tooltip.none.tooltip": "完全不在提示框中添加任何关于物品已幻化的信息。",
+  "transmog.config.disable_during_pvp_duration": "PvP 期间禁用",
+  "transmog.config.tooltip.none": "无",
+  "transmog.config.tooltip": "提示框详细程度",
+  "transmog.config.disable_during_pvp_duration.tooltip": "如果你攻击或被其他玩家攻击，则在设定时间内暂时禁用幻化渲染。设为 0 则忽略 PvP。",
+  "transmog.config.tooltip.minimal.tooltip": "在提示框中添加物品所幻化成的外观物品的名称。",
+  "transmog.config.tooltip.minimal": "简洁",
+  "transmog.config.tooltip.full": "完整",
+  "transmog.config.tooltip.full.tooltip": "在提示框中添加物品所幻化成的外观物品的原始提示信息。这是默认选项。"
+}

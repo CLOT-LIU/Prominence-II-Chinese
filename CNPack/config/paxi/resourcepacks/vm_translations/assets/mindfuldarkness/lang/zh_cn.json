@@ -1,0 +1,15 @@
+{
+  "screen.daytime_switcher.algorithm": "算法",
+  "screen.debug.identifier": "界面标识符：%s",
+  "screen.daytime_switcher.algorithm.hsl": "HSL",
+  "screen.daytime_switcher.algorithm.grayscale_and_hsl": "灰度 + HSL",
+  "screen.daytime_switcher.algorithm.hsv": "HSV",
+  "screen.daytime_switcher.algorithm.grayscale_and_hsp": "灰度 + HSP",
+  "screen.debug.menuType": "菜单类型：%s",
+  "screen.daytime_switcher.algorithm.linear": "线性",
+  "screen.daytime_switcher.algorithm.grayscale_and_linear": "灰度 + 线性",
+  "screen.daytime_switcher.interface_darkness": "界面暗度",
+  "screen.daytime_switcher.algorithm.grayscale_and_hsv": "灰度 + HSV",
+  "screen.daytime_switcher.algorithm.hsp": "HSP",
+  "screen.daytime_switcher.front_brightness": "字体亮度"
+}

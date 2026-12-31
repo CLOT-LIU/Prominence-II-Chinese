@@ -1,0 +1,13 @@
+{
+  "commands.shape.fail.too_much": "配置的形状返回了过多的位置，无法迭代（最大 %s，指定 %s）",
+  "commands.export.dynamic.fail.multiplayer": "你无法在多人游戏中导出动态内容！",
+  "modmenu.descriptionTranslation.dawn": "便于创建游戏功能的 API。\n还为创作者提供了实用的命令、实体和工具。",
+  "chat.fileExplorer.click": "点击在文件资源管理器中打开",
+  "commands.export.success": "导出成功！在此查看文件：%s",
+  "commands.shape.fail.invalid_id": "不存在 ID 为 \"%s\" 的已配置形状",
+  "commands.export.start": "开始导出，可能会出现服务器卡顿和内存占用升高……",
+  "commands.export.fail.unknown": "导出过程中发生了异常，更多信息请查看日志文件。",
+  "commands.shape.fill.success": "已成功填充配置的形状 \"%s\"，使用了 %sx %s",
+  "commands.shape.fail.too_complex": "配置的形状对于分配给游戏的内存来说过于复杂，请尝试降低形状复杂度（例如处理器数量）或增加分配给游戏的内存。",
+  "commands.export.fail.already_exists": "此导出的文件夹已存在！在此查看：%s，如需重新导出请将其删除。"
+}

@@ -1,0 +1,7 @@
+{
+  "merequester.midnightconfig.REQUESTS": "每个请求器的请求数",
+  "merequester.midnightconfig.title": "ME 请求器配置",
+  "itemGroup.merequester.tab": "ME 请求器",
+  "merequester.midnightconfig.REQUIRE_CHANNEL": "请求器需要频道",
+  "merequester.midnightconfig.IDLE_ENERGY": "请求器空闲耗能"
+}

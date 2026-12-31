@@ -1,0 +1,11 @@
+{
+  "log.error.saveAnchorList": "ESM：保存锚点列表时出错\\n %s",
+  "log.warn.loadAnchorList": "ESM：未找到锚点列表；正在创建空的锚点列表",
+  "log.warn.loadMuffledList": "ESM：未找到静音列表；正在创建空的静音列表",
+  "log.error.loadMuffledList": "ESM：加载静音音效列表时出错：\\n %s",
+  "main_screen.side_screen.radius_edit": "半径： ",
+  "log.error.saveMuffledList": "ESM：保存静音音效列表时出错：\\n %s",
+  "log.error.loadAnchorList": "ESM：加载锚点列表时出错：\\n %s",
+  "slider.btn.volume": "音量：%s",
+  "main_screen.btn.anchors.set_range": "范围：1 - %s"
+}

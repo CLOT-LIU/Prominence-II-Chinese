@@ -1,0 +1,23 @@
+{
+  "title.screen.bclib.worldgen.nether_amplified": "下界高度加倍（放大）",
+  "tooltip.bclib.place_underwater_depth": "最小深度：%d",
+  "title.link.bclib.discord": "Discord",
+  "title.screen.bclib.worldgen.nether_vertical_biome_size": "生物群系高度",
+  "bclib.updates.modrinth_link": "[Modrinth]",
+  "bclib.updates.curseforge_link": "[CurseForge]",
+  "title.screen.bclib.worldgen.nether_vertical": "生成垂直生物群系",
+  "title.config.bclib.client.infos.survives_on_hint": "以工具提示形式显示“生存于”提示",
+  "generator.bclib.amplified": "放大 & BetterX",
+  "title.config.bclib.main.infos.verbose": "详细日志",
+  "title.config.bclib.client.ui.preferModrinthForUpdates": "更新时优先使用 Modrinth",
+  "entity.bclib.chair": "座位",
+  "bclib.updates.download_link": "下载",
+  "title.screen.bclib.worldgen.custom_nether_biome_source": "使用自定义下界生物群系源",
+  "tooltip.bclib.place_underwater_on": "可在以下方块上于水下生存：%s",
+  "tooltip.bclib.pottable_on": "可盆栽于：%s",
+  "title.screen.bclib.worldgen.custom_end_biome_source": "使用自定义末地生物群系源",
+  "title.screen.bclib.worldgen.nether_biome_size": "生物群系大小",
+  "generator.bclib.normal": "BetterX",
+  "generator.bclib.large": "大型 & BetterX",
+  "tooltip.bclib.place_underwater": "可在水下生存"
+}

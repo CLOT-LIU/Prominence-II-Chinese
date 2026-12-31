@@ -1,0 +1,9 @@
+{
+  "info.lollipop.fe.per.mb": "%s FE/%s mB",
+  "info.lollipop.mb": "%s mB",
+  "info.lollipop.fe": "%s FE",
+  "info.lollipop.mb.pet.tick": "%s mB/t",
+  "info.lollipop.fe.stored": "%s/%s FE",
+  "info.lollipop.fe.pet.tick": "%s FE/t",
+  "info.lollipop.mb.stored": "%s/%s mB"
+}

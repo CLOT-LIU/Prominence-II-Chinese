@@ -1,0 +1,5 @@
+{
+  "player.gravity.warn": "你正受到末影龙飞行魔法的影响！快落地，否则后果自负！",
+  "death.attack.weakexplosion": "末影龙把 %s 炸成了碎片",
+  "player.gravity.hurt": "末影龙的重力飞行魔法击中了你，令你身受重伤！"
+}

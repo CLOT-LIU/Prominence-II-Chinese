@@ -1,0 +1,86 @@
+{
+  "block.minecells.brown_ribbon_flag": "棕色缎带旗",
+  "block.minecells.large_lime_ribbon_flag": "大型黄绿色缎带旗",
+  "block.minecells.blue_ribbon_flag": "蓝色缎带旗",
+  "gui.minecells.doorway_selection.boss": "Boss 地牢",
+  "gui.minecells.doorway_selection.requirement.advancement.vine_rune": "在有罪者的大道获得藤蔓符文",
+  "item.minecells.cell_holder": "细胞容器",
+  "item.minecells.shield.cooldown": "冷却时间：%ss",
+  "advancements.minecells.unlock.have_64_cells.description": "在物品栏中拥有一整组怪物细胞",
+  "block.minecells.yellow_ribbon_flag": "黄色缎带旗",
+  "item.minecells.bow.draw_time": "拉弓时间：%ss",
+  "block.minecells.large_gray_ribbon_flag": "大型灰色缎带旗",
+  "block.minecells.lime_ribbon_flag": "黄绿色缎带旗",
+  "item.minecells.bow.cooldown": "冷却时间：%ss",
+  "block.minecells.green_ribbon_flag": "绿色缎带旗",
+  "block.minecells.beam_placer": "光束放置器",
+  "item.minecells.speical_ability_press": "按 [右键] 使用技能：%sHP（%ss 冷却）",
+  "item.minecells.crit_damage": "暴击伤害：+%sHP",
+  "block.minecells.black_ribbon_flag": "黑色缎带旗",
+  "gui.minecells.doorway_selection.locked": "已锁定 - 需求：",
+  "block.minecells.large_cyan_ribbon_flag": "大型青色缎带旗",
+  "block.minecells.white_ribbon_flag": "白色缎带旗",
+  "gui.minecells.doorway_selection.requirement.visit": "从 %s 进入",
+  "block.minecells.large_blue_ribbon_flag": "大型蓝色缎带旗",
+  "block.minecells.orange_ribbon_flag": "橙色缎带旗",
+  "block.minecells.light_gray_ribbon_flag": "淡灰色缎带旗",
+  "block.minecells.large_purple_ribbon_flag": "大型紫色缎带旗",
+  "gui.minecells.doorway_selection.buttons.apply_only_me": "仅为我一人打开传送门",
+  "advancements.minecells.unlock.have_64_cells": "在物品栏中拥有一整组怪物细胞",
+  "block.minecells.purple_ribbon_flag": "紫色缎带旗",
+  "block.minecells.large_yellow_ribbon_flag": "大型黄色缎带旗",
+  "block.minecells.magenta_ribbon_flag": "品红色缎带旗",
+  "block.minecells.large_orange_ribbon_flag": "大型橙色缎带旗",
+  "block.minecells.cyan_ribbon_flag": "青色缎带旗",
+  "block.minecells.large_magenta_ribbon_flag": "大型品红色缎带旗",
+  "book.minecells.entries.dimensions.promenade.title1": "有罪者的大道",
+  "block.minecells.large_green_ribbon_flag": "大型绿色缎带旗",
+  "block.minecells.large_light_gray_ribbon_flag": "大型淡灰色缎带旗",
+  "item.minecells.shield.damage_reduction": "格挡可减少 %s%% 伤害",
+  "block.minecells.large_white_ribbon_flag": "大型白色缎带旗",
+  "block.minecells.large_black_ribbon_flag": "大型黑色缎带旗",
+  "block.minecells.large_light_blue_ribbon_flag": "大型淡蓝色缎带旗",
+  "gui.minecells.doorway_selection.title": "选择维度",
+  "block.minecells.large_pink_ribbon_flag": "大型粉红色缎带旗",
+  "item.minecells.bow.damage": "伤害：%sHP",
+  "gui.minecells.doorway_selection.buttons.close": "关闭传送门",
+  "item.minecells.bow.crit_damage": "暴击伤害：+%sHP",
+  "gui.minecells.doorway_selection.buttons.apply_everyone": "为所有人打开传送门",
+  "item.minecells.special_ability_hold": "按住 [右键] 使用技能：%sHP（%ss 冷却）",
+  "block.minecells.large_brown_ribbon_flag": "大型棕色缎带旗",
+  "item.minecells.shield.parry_damage": "招架伤害：%sHP",
+  "block.minecells.light_blue_ribbon_flag": "淡蓝色缎带旗",
+  "block.minecells.gray_ribbon_flag": "灰色缎带旗",
+  "block.minecells.pink_ribbon_flag": "粉红色缎带旗",
+  "item.minecells.cell_holder.full": [
+    {
+      "text": "右键取出",
+      "color": "gray"
+    }
+  ],
+  "item.minecells.cell_holder.cell_count": [
+    {
+      "text": "已存储细胞： ",
+      "color": "#46D4FF"
+    },
+    {
+      "index": 0
+    }
+  ],
+  "item.minecells.cell_holder.empty": [
+    {
+      "text": "空。\n手持怪物细胞点击即可存储。",
+      "color": "gray"
+    }
+  ],
+  "item.minecells.infantry_bow.description": "对近距离目标造成暴击伤害。",
+  "item.minecells.prison_doorway.visited": "%1$s 附近的区域已探索：%2$s",
+  "item.minecells.crowbar.description": "摧毁一扇门后，攻击会造成暴击伤害。",
+  "item.minecells.spite_sword.description": "如果你最近受到过伤害，攻击会造成暴击伤害。",
+  "item.minecells.prison_doorway.not_visited": "%1$s 附近的区域尚未探索：%2$s",
+  "item.minecells.balanced_blade.description": "连续攻击时每次命中都会造成更高伤害，最多叠加 10 层。",
+  "item.minecells.nerves_of_steel.description": "在恰当时机射击会造成暴击伤害。",
+  "item.minecells.marksmans_bow.description": "对远处目标造成暴击伤害。",
+  "item.minecells.assassins_dagger.description": "从背后击中敌人时造成暴击伤害。",
+  "item.minecells.nutcracker.description": "对被冰冻或眩晕的敌人造成暴击伤害。"
+}

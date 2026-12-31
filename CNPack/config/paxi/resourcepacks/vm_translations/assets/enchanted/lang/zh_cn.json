@@ -269,5 +269,9 @@
   "tooltip.enchanted.rite_requirement.weather": "所需天气：",
   "tooltip.enchanted.rite_requirement.weather.clear": "晴天",
   "tooltip.enchanted.rite_requirement.weather.raining": "降雨",
-  "tooltip.enchanted.rite_requirement.weather.thundering": "雷暴"
+  "tooltip.enchanted.rite_requirement.weather.thundering": "雷暴",
+  "jei.enchanted.mutandis_extremis": "超级转生粉",
+  "tab.enchanted.main": "Enchanted",
+  "jei.enchanted.mutandis": "转生粉",
+  "rite.enchanted.transpose_caster_waystone": "移位仪式"
 }

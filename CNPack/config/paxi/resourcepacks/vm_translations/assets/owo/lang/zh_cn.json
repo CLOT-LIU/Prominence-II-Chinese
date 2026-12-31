@@ -1,0 +1,107 @@
+{
+  "text.owo.config.button.ignore_restart": "稍后重启",
+  "text.owo.config.search.matches": "%d / %d",
+  "text.owo.configure_hot_reload.reload_from.unset": "未设置",
+  "text.owo.config.button.reload": "重新加载",
+  "text.owo.config.search.no_matches": "无匹配项",
+  "text.owo.config.boolean_toggle.disabled": [
+    "",
+    {
+      "color": "gray",
+      "text": "["
+    },
+    {
+      "color": "#EB1D36",
+      "text": "❌"
+    },
+    {
+      "color": "gray",
+      "text": "]"
+    },
+    " 已禁用"
+  ],
+  "text.owo.config.list.add_entry": "添加条目",
+  "text.owo.config.button.range.edit_as_text": "以文本编辑",
+  "text.owo.config.button.done": "完成",
+  "text.owo.configure_hot_reload.title": "配置热重载",
+  "text.owo.config.boolean_toggle.enabled": [
+    "",
+    {
+      "color": "gray",
+      "text": "["
+    },
+    {
+      "color": "#28FFBF",
+      "text": "✔"
+    },
+    {
+      "color": "gray",
+      "text": "]"
+    },
+    " 已启用"
+  ],
+  "text.owo.config.search": "搜索...",
+  "text.owo.configure_hot_reload.choose_ui_model_source": "选择 UI 模型来源",
+  "text.owo.config.must_restart": "你所做的一些更改需要重启才能生效",
+  "text.owo.config.button.exit_minecraft": "退出 Minecraft",
+  "text.owo.configure_hot_reload.save": "保存",
+  "text.owo.config.button.range.edit_with_slider": "用滑块编辑",
+  "text.owo.configure_hot_reload.choose_file": "选择文件",
+  "text.owo.config.sections": {
+    "text": "分区",
+    "underlined": true
+  },
+  "text.owo.configure_hot_reload.reload_from": [
+    {
+      "text": "重载自： ",
+      "color": "yellow"
+    },
+    {
+      "index": 0,
+      "color": "gray"
+    }
+  ],
+  "text.owo.config.managed_by_server": [
+    {
+      "text": "⚑ ",
+      "color": "#EB1D36"
+    },
+    {
+      "text": "此选项由服务器管理\n   断开连接后可编辑",
+      "color": "gray"
+    }
+  ],
+  "text.owo.itemGroup.tab_template": [
+    {
+      "index": 0
+    },
+    {
+      "text": " > ",
+      "color": "gray"
+    },
+    {
+      "index": 1,
+      "color": "dark_gray"
+    }
+  ],
+  "text.owo.config.applies_after_restart": [
+    {
+      "text": "⏻ ",
+      "color": "#FAEA48"
+    },
+    {
+      "text": "此选项将在重启后生效",
+      "color": "gray"
+    }
+  ],
+  "text.owo.configure_hot_reload.model": [
+    {
+      "text": "模型： ",
+      "color": "yellow"
+    },
+    {
+      "index": 0,
+      "color": "gray"
+    }
+  ]
+}

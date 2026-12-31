@@ -1,0 +1,8 @@
+{
+  "gamerule.growLargeWillows": "生长大型柳树",
+  "gamerule.growLargeAnchorTrees": "生长大型锚树",
+  "gamerule.growLargeAnchorTrees.description": "控制是否让种在地面的 2x2 锚树树苗向上生长成巨型锚树。不影响自然生成的树木。",
+  "gamerule.growLargeWillows.description": "控制 2x2 的柳树树苗是否生长成巨型柳树。不影响自然生成的树木。",
+  "block.betternether.mushroom_fir_trimmed_chest": "镶边冷杉菇木箱",
+  "block.betternether.mushroom_fir_trunk": "冷杉菇木树干"
+}

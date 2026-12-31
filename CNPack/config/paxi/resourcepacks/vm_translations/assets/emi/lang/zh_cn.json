@@ -1,0 +1,11 @@
+{
+  "emi.cheat_mode.true": "始终",
+  "key.keyboard.control": "Ctrl",
+  "key.keyboard.shift": "Shift",
+  "tooltip.emi.synfav.remaining": "剩余 %s",
+  "key.keyboard.alt": "Alt",
+  "tooltip.emi.synfav.batches_remaining": "剩余 %s 次合成",
+  "emi.cheat_mode.creative": "仅创造模式",
+  "emi.cheat_mode.false": "从不",
+  "tooltip.emi.synfav.obtained": "已获得 %s/%s"
+}

@@ -237,5 +237,10 @@
   "spell.spellbladenext.defiance_of_destiny.name": "蔑视姿态",
   "spell.spellbladenext.overpower.name": "压制",
   "effect.spellbladenext.spellstrike": "法术打击",
-  "error.spellbladenext.shieldreq": "我需要一面盾牌才能这么做。"
+  "error.spellbladenext.shieldreq": "我需要一面盾牌才能这么做。",
+  "Triggers Elemental Novas on hit, with a 1 second base cooldown and a 0.8 coefficient.": "命中时触发元素星爆，基础冷却时间为 1 秒，系数为 0.8。",
+  "Requires runes of the right type, or Spell Infinity.": "需要对应类型的符文，或拥有法术无限附魔。",
+  "The end is written into the beginning.": "终末早已写于起始。",
+  "A weapon born of nothingness,": "一把诞生于虚无的武器，",
+  "can only create more nothingness.": "只能造出更多的虚无。"
 }

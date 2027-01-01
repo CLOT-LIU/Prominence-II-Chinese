@@ -4,5 +4,10 @@
   "midnightconfig.action.file_chooser": "打开文件选择器",
   "midnightconfig.action.color_chooser": "打开颜色选择器",
   "midnightconfig.action.list_index": "正在编辑索引 %s 处的列表",
-  "midnightlib.curseforge": "CurseForge"
+  "midnightlib.curseforge": "CurseForge",
+  "midnightlib.midnightconfig.background_texture": "配置界面背景的纹理",
+  "midnightlib.midnightconfig.midnighthats_description": "§nMidnightHats（支持者帽子）",
+  "midnightlib.midnightconfig.midnightlib_description": "§nMidnightLib（通用库）",
+  "midnightlib.midnightconfig.special_hats": "启用支持者帽子",
+  "modmenu.descriptionTranslation.midnightlib": "MidnightDust 团队模组的通用前置库。\n提供配置 API、与其他模组的自动集成、通用工具以及装饰性内容。"
 }

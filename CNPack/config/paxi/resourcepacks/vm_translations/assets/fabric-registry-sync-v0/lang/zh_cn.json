@@ -1,0 +1,7 @@
+{
+  "fabric-registry-sync-v0.unknown-remote.footer": "以及另外 %d 项...",
+  "fabric-registry-sync-v0.unknown-remote.subtitle.1": "这通常是由于客户端与服务端的模组集合不匹配导致的。",
+  "fabric-registry-sync-v0.unknown-remote.subtitle.2": " 更多详情请查看客户端日志。\n以下注册表命名空间可能与此相关：\n\n",
+  "fabric-registry-sync-v0.unknown-remote.title.plural": "收到了 %d 个此客户端未知的注册表条目。\n",
+  "fabric-registry-sync-v0.unknown-remote.title.singular": "收到了一个此客户端未知的注册表条目。\n"
+}

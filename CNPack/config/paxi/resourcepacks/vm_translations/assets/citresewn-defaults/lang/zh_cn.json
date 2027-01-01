@@ -1,0 +1,6 @@
+{
+  "config.citresewn-defaults.title": "CIT Resewn：默认设置",
+  "config.citresewn-defaults.tooltip": "前往默认设置菜单",
+  "config.citresewn-defaults.type_enchantment_scroll_multiplier.title": "附魔闪光：滚动倍率",
+  "config.citresewn-defaults.type_enchantment_scroll_multiplier.tooltip": "CIT 附魔闪光滚动速度的通用倍率"
+}

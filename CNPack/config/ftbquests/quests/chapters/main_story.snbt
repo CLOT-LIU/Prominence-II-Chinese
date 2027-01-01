@@ -194,7 +194,7 @@
 						id: "prominent:loot_box"
 						tag: {
 							display: {
-								Name: "{\"text\":\"Tier 3 Trinket Chest\",\"italic\":false,\"color\":\"gold\"}"
+								Name: "{\"text\":\"三阶饰品箱\",\"italic\":false,\"color\":\"gold\"}"
 							}
 							lottery_id: "prominent:t3_trinket_lottery"
 						}
@@ -208,7 +208,7 @@
 						id: "prominent:loot_box"
 						tag: {
 							display: {
-								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+								Name: "{\"text\":\"资源箱\",\"italic\":false,\"color\":\"gold\"}"
 							}
 							lottery_id: "prominent:resource_1_lottery"
 						}
@@ -303,7 +303,7 @@
 						id: "prominent:loot_box"
 						tag: {
 							display: {
-								Name: "{\"text\":\"Marium's Weaponry Chest\",\"italic\":false,\"color\":\"gold\"}"
+								Name: "{\"text\":\"Marium的武器箱\",\"italic\":false,\"color\":\"gold\"}"
 							}
 							lottery_id: "prominent:mariums_weaponry_lottery"
 						}
@@ -381,7 +381,7 @@
 						id: "prominent:loot_box"
 						tag: {
 							display: {
-								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+								Name: "{\"text\":\"治疗箱\",\"italic\":false,\"color\":\"gold\"}"
 							}
 							lottery_id: "prominent:healing_lottery"
 						}
@@ -395,7 +395,7 @@
 						id: "prominent:loot_box"
 						tag: {
 							display: {
-								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+								Name: "{\"text\":\"治疗箱\",\"italic\":false,\"color\":\"gold\"}"
 							}
 							lottery_id: "prominent:healing_lottery"
 						}
@@ -409,7 +409,7 @@
 						id: "prominent:loot_box"
 						tag: {
 							display: {
-								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+								Name: "{\"text\":\"资源箱\",\"italic\":false,\"color\":\"gold\"}"
 							}
 							lottery_id: "prominent:resource_1_lottery"
 						}
@@ -491,7 +491,7 @@
 						id: "prominent:loot_box"
 						tag: {
 							display: {
-								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+								Name: "{\"text\":\"治疗箱\",\"italic\":false,\"color\":\"gold\"}"
 							}
 							lottery_id: "prominent:healing_lottery"
 						}
@@ -659,7 +659,7 @@
 						id: "prominent:loot_box"
 						tag: {
 							display: {
-								Name: "{\"text\":\"Tier 4 Trinket Chest\",\"italic\":false,\"color\":\"gold\"}"
+								Name: "{\"text\":\"四阶饰品箱\",\"italic\":false,\"color\":\"gold\"}"
 							}
 							lottery_id: "prominent:t4_trinket_lottery"
 						}
@@ -735,7 +735,7 @@
 						id: "prominent:loot_box"
 						tag: {
 							display: {
-								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+								Name: "{\"text\":\"资源箱\",\"italic\":false,\"color\":\"gold\"}"
 							}
 							lottery_id: "prominent:resource_1_lottery"
 						}
@@ -817,7 +817,7 @@
 						id: "prominent:loot_box"
 						tag: {
 							display: {
-								Name: "{\"text\":\"Tier 4 Trinket Chest\",\"italic\":false,\"color\":\"gold\"}"
+								Name: "{\"text\":\"四阶饰品箱\",\"italic\":false,\"color\":\"gold\"}"
 							}
 							lottery_id: "prominent:t4_trinket_lottery"
 						}
@@ -831,7 +831,7 @@
 						id: "prominent:loot_box"
 						tag: {
 							display: {
-								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+								Name: "{\"text\":\"治疗箱\",\"italic\":false,\"color\":\"gold\"}"
 							}
 							lottery_id: "prominent:healing_lottery"
 						}
@@ -1553,7 +1553,7 @@
 						id: "prominent:loot_box"
 						tag: {
 							display: {
-								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+								Name: "{\"text\":\"资源箱\",\"italic\":false,\"color\":\"gold\"}"
 							}
 							lottery_id: "prominent:resource_1_lottery"
 						}
@@ -2021,7 +2021,7 @@
 						id: "prominent:loot_box"
 						tag: {
 							display: {
-								Name: "{\"text\":\"Marium's Weaponry Chest\",\"italic\":false,\"color\":\"gold\"}"
+								Name: "{\"text\":\"Marium的武器箱\",\"italic\":false,\"color\":\"gold\"}"
 							}
 							lottery_id: "prominent:mariums_weaponry_lottery"
 						}

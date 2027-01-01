@@ -1078,7 +1078,7 @@
   "command.prominent.show_dev_badge.hidden": "你的开发者徽章已隐藏。",
   "command.prominent.show_dev_badge.not_developer": "仅有Cinderstone Studios的开发者可使用此命令。",
   "command.prominent.show_dev_badge.unavailable": "开发者名单当前不可用，请稍后再试。",
-  "itemGroup.prominent.prominent_base_tab": "Prominent",
+  "itemGroup.prominent.prominent_base_tab": "卓越",
   "prominent.command.cinders.get": "%s拥有%s个熔烬。",
   "prominent.command.cinders.set": "已将%s的熔烬数设为%s。",
   "prominent.command.cinders.add": "已将%s个熔烬给予%s。当前数量：%s",
@@ -1360,5 +1360,18 @@
   "message.prominent.artifact_upgrader.no_artifact": "在释放结晶残余前请先绑定一件神器。",
   "tooltip.prominent.used_boss_ticket.line1": "该门票已被消耗。",
   "emi.prominent.trade.waypoint": "设置路径点",
-  "message.prominent.iratus.config_error": "无法读取 %s。伊拉图斯将保持当前数值，详情请查看日志"
+  "message.prominent.iratus.config_error": "无法读取 %s。伊拉图斯将保持当前数值，详情请查看日志",
+  "emi.category.prominent.primordial_forge": "原初锻炉",
+  "emi.prominent.primordial_forge.requires_completed_forge": "需要已完整建造的原初锻炉",
+  "prominent.boss_name.bosses_of_mass_destruction.obsidilith": "黑曜巨石柱",
+  "prominent.boss_name.bosses_of_mass_destruction.void_blossom": "虚空之花",
+  "prominent.gui.cinder_trade.confirm.hint": "按住 Ctrl 并点击以确认。",
+  "prominent.gui.cinder_trade.confirm.hint.mac": "按住 Cmd 并点击以确认。",
+  "prominent.gui.cinder_trade.confirm.irreversible": "此交易无法撤销。",
+  "prominent.gui.cinder_trade.quantity": "×%s",
+  "prominent.gui.cinder_trade.quantity.max": "最大",
+  "prominent.gui.cinder_trade.quantity.max.tooltip": "尽可能多地购买你能负担并携带的数量",
+  "prominent.gui.primordial_forge.craft.busy": "原初锻炉正在锻造你的一件装备。",
+  "prominent.gui.primordial_forge.craft.failed": "锻造失败。在原初锻炉完成之前，请将所需材料和熔烬保留在物品栏中。",
+  "serkonid.title.trader": [{"text": "商人", "color": "#f3a6ff"}]
 }

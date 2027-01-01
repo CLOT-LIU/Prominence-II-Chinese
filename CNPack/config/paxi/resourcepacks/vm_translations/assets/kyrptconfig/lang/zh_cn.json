@@ -1,0 +1,14 @@
+{
+  "key.kyrptconfig.config.add": "添加",
+  "key.kyrptconfig.config.clear": "清空",
+  "key.kyrptconfig.config.delete": "删除",
+  "key.kyrptconfig.config.exit": "退出",
+  "key.kyrptconfig.config.false": "否",
+  "key.kyrptconfig.config.hastags": "此字段支持标签",
+  "key.kyrptconfig.config.nothastags": "此字段不支持标签",
+  "key.kyrptconfig.config.reset": "重置",
+  "key.kyrptconfig.config.restartRequired": "需要重启",
+  "key.kyrptconfig.config.saveExit": "保存并退出",
+  "key.kyrptconfig.config.tagsdisplay": "注意：标签仅会在游戏中正确显示",
+  "key.kyrptconfig.config.true": "是"
+}

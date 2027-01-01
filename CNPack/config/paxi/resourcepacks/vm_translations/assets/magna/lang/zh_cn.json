@@ -1,0 +1,13 @@
+{
+  "enchantment.magna.gigantism_curse": "巨人诅咒",
+  "enchantment.magna.gigantism_curse_desc": "以降低挖掘速度为代价，增大锤子的破坏半径。",
+  "text.autoconfig.magna.category.default": "常规",
+  "text.autoconfig.magna.option.breakSingleBlockWhenSneaking": "潜行时是否只破坏单个方块。",
+  "text.autoconfig.magna.option.disableExtendedHitboxWhileSneaking": "潜行时是否禁用扩展判定箱。",
+  "text.autoconfig.magna.option.enableAllBlockBreakingAnimation": "是否在所有方块上显示方块破坏动画。",
+  "text.autoconfig.magna.option.enableExtendedHitbox": "是否对适用工具启用扩展判定箱。",
+  "text.autoconfig.magna.option.fullBlockShapes": "扩展判定箱中是否将非完整方块（楼梯、台阶）视为完整方块。",
+  "text.autoconfig.magna.option.highlightAirBlocks": "扩展判定箱是否显示空气方块（或其他没有判定箱的方块）。",
+  "text.autoconfig.magna.option.individualBlockOutlines": "扩展判定箱中的每个方块是否单独显示轮廓。",
+  "text.autoconfig.magna.title": "Magna 配置"
+}

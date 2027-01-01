@@ -1686,7 +1686,7 @@
 						id: "prominent:loot_box"
 						tag: {
 							display: {
-								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+								Name: "{\"text\":\"治疗箱\",\"italic\":false,\"color\":\"gold\"}"
 							}
 							lottery_id: "prominent:healing_lottery"
 						}
@@ -1940,7 +1940,7 @@
 						id: "prominent:loot_box"
 						tag: {
 							display: {
-								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+								Name: "{\"text\":\"资源箱\",\"italic\":false,\"color\":\"gold\"}"
 							}
 							lottery_id: "prominent:resource_1_lottery"
 						}
@@ -2225,7 +2225,7 @@
 						id: "prominent:loot_box"
 						tag: {
 							display: {
-								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+								Name: "{\"text\":\"治疗箱\",\"italic\":false,\"color\":\"gold\"}"
 							}
 							lottery_id: "prominent:healing_lottery"
 						}
@@ -2239,7 +2239,7 @@
 						id: "prominent:loot_box"
 						tag: {
 							display: {
-								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+								Name: "{\"text\":\"资源箱\",\"italic\":false,\"color\":\"gold\"}"
 							}
 							lottery_id: "prominent:resource_1_lottery"
 						}
@@ -2353,7 +2353,7 @@
 						id: "prominent:loot_box"
 						tag: {
 							display: {
-								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+								Name: "{\"text\":\"治疗箱\",\"italic\":false,\"color\":\"gold\"}"
 							}
 							lottery_id: "prominent:healing_lottery"
 						}
@@ -2419,7 +2419,7 @@
 						id: "prominent:loot_box"
 						tag: {
 							display: {
-								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+								Name: "{\"text\":\"治疗箱\",\"italic\":false,\"color\":\"gold\"}"
 							}
 							lottery_id: "prominent:healing_lottery"
 						}

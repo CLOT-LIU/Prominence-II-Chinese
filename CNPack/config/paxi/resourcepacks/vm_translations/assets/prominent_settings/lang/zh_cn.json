@@ -143,5 +143,15 @@
     "options.essential.open_settings": "打开Essential设置",
     "options.prominent_settings.main_menu_volume": "主菜单",
     "prominent_settings.credits.none": "没有可显示的致谢数据",
-    "options.prominent_settings.mc_credits": "Minecraft致谢"
+    "options.prominent_settings.mc_credits": "Minecraft致谢",
+    "options.prominent_settings.dimension_transitions": "维度切换",
+    "options.prominent_settings.dimension_transitions.always": "始终",
+    "options.prominent_settings.dimension_transitions.disabled": "禁用",
+    "options.prominent_settings.dimension_transitions.first_time": "仅首次",
+    "options.prominent_settings.dimension_transitions.tooltip": "控制前往其他维度时的屏幕黑屏和标题画面。",
+    "options.prominent_settings.entrance_fog": "瓦兹之门雾气",
+    "options.prominent_settings.entrance_fog.full": "全开",
+    "options.prominent_settings.entrance_fog.light": "轻度",
+    "options.prominent_settings.entrance_fog.off": "关闭",
+    "options.prominent_settings.entrance_fog.tooltip": "从瓦兹之门涌出的雾气。如果靠近时帧率下降，可设为“轻度”或“关闭”。"
 }

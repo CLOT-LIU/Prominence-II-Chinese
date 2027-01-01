@@ -11,5 +11,7 @@
 	"prominent_talents.talent_menu.artifact_upgrades": "神器升级",
 	"prominent_talents.talent_menu.artifact_points_left": "剩余神器升级点数：",
 	"prominent_talents.talent_menu.artifact_level": "神器等级：%s",
-	"prominent_talents.talent_menu.artifact_power": "神器能量：%s"
+	"prominent_talents.talent_menu.artifact_power": "神器能量：%s",
+	"item.prominent_talents.level_stat_indicator": "属性统计",
+	"prominent_talents.gui.player_level": "属性统计"
 }

@@ -1,0 +1,4 @@
+{
+  "messages.kittyconfig.failedPerimissionCheck": "你没有权限编辑此服务器上的配置",
+  "messages.kittyconfig.sync.failed": "同步配置到客户端失败"
+}

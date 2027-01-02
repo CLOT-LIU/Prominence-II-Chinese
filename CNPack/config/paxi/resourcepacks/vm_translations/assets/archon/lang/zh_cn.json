@@ -21,5 +21,6 @@
   "advancements.archon.root.title": "Archon",
   "enchantment.archon.reaping": "收割",
   "text.archon.undead.power": "灵魂之力：%s",
-  "item.archon.soul": "灵魂"
+  "item.archon.soul": "灵魂",
+  "attribute.name.generic.mana_regen_speed": "魔力回复速度"
 }

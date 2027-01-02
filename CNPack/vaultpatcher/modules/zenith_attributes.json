@@ -1,0 +1,32 @@
+[
+  {
+    "authors": "3093FengMing",
+    "name": "Zenith Attributes 硬编码文本本地化",
+    "desc": "将属性界面中的硬编码按钮文本接入 i18n。",
+    "mods": "Zenith Attributes Renewed 1.1.0 (Minecraft 1.20.1)",
+    "dynamic": false,
+    "i18n": true
+  },
+  {
+    "target_class": [
+      "dev.shadowsoffire.attributeslib.client.AttributesGui"
+    ],
+    "pairs": [
+      {
+        "key": "Hide Unchanged",
+        "value": "vp.zenith_attributes.gui.hide_unchanged"
+      }
+    ]
+  },
+  {
+    "target_class": [
+      "dev.shadowsoffire.attributeslib.client.AttributesGui$HideUnchangedButton"
+    ],
+    "pairs": [
+      {
+        "key": "Hide Unchanged Attributes",
+        "value": "vp.zenith_attributes.gui.hide_unchanged_attributes"
+      }
+    ]
+  }
+]

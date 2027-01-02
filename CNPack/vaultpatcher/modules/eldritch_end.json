@@ -1,0 +1,29 @@
+[
+  {
+    "authors": "3093FengMing",
+    "name": "Eldritch End 硬编码文本本地化",
+    "desc": "将 Eldritch End 腐化面板中的硬编码显示文本接入 i18n。",
+    "mods": "Eldritch End 0.3.4 (Minecraft 1.20.1)",
+    "dynamic": false,
+    "i18n": true
+  },
+  {
+    "target_class": [
+      "elocindev.eldritch_end.corruption.CorruptionDisplayTooltip"
+    ],
+    "pairs": [
+      {
+        "key": " Corruption Resistance",
+        "value": "vp.eldritch_end.tooltip.corruption_resistance"
+      },
+      {
+        "key": " Corruption",
+        "value": "vp.eldritch_end.tooltip.corruption"
+      },
+      {
+        "key": " Affected Corruption",
+        "value": "vp.eldritch_end.tooltip.affected_corruption"
+      }
+    ]
+  }
+]

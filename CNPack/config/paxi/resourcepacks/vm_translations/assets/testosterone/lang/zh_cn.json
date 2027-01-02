@@ -148,5 +148,6 @@
   "advancement.testosterone.roadkill.description": "带着类固醇之怒撞倒一个敌人。",
   "testosterone.ponder.decanter_main.text_1": "卧螺离心机可在储罐之间将一种流体转换为另一种流体",
   "block.testosterone.aequalis": "均衡石",
-  "sounds.testosterone.ground_slam_sfx": "砸地"
+  "sounds.testosterone.ground_slam_sfx": "砸地",
+  "attribute.testosterone.step_height_addition": "跨步高度提升"
 }

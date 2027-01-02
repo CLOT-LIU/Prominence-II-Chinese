@@ -1,7 +1,9 @@
 {
   "modules": [
     "prominent",
-    "tierify"
+    "tierify",
+    "eldritch_end",
+    "zenith_attributes"
   ],
   "default_language": "zh_cn",
   "class_patch": false,

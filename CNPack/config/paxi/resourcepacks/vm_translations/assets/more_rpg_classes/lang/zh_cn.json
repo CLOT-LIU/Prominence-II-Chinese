@@ -59,5 +59,6 @@
   "enchantment.more_rpg_classes.earth_mastery" : "地系精通",
   "enchantment.more_rpg_classes.earth_mastery.desc" : "提高你造成的地系法术伤害",
   "enchantment.more_rpg_classes.water_mastery" : "水系精通",
-  "enchantment.more_rpg_classes.water_mastery.desc" : "提高你造成的水系法术伤害"
+  "enchantment.more_rpg_classes.water_mastery.desc" : "提高你造成的水系法术伤害",
+  "attribute.name.more_rpg_classes.tenacity": "韧性"
 }

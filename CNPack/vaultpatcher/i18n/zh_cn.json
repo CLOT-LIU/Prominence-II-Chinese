@@ -164,5 +164,10 @@
   "vp.prominent.gui.you": "你",
   "vp.prominent.gui.zealot": "邪教徒",
   "vp.prominent.gui.minimap_has_not_rendered_yet": "小地图尚未渲染。",
-  "vp.prominent.gui.xaero_overlay_offsets_overlay": "Xaero 叠加层偏移量 overlay="
+  "vp.prominent.gui.xaero_overlay_offsets_overlay": "Xaero 叠加层偏移量 overlay=",
+  "vp.eldritch_end.tooltip.corruption_resistance": " 腐化抗性",
+  "vp.eldritch_end.tooltip.corruption": " 腐化",
+  "vp.eldritch_end.tooltip.affected_corruption": " 实际腐化",
+  "vp.zenith_attributes.gui.hide_unchanged": "隐藏未变动属性",
+  "vp.zenith_attributes.gui.hide_unchanged_attributes": "隐藏未变动属性"
 }
